@@ -6,7 +6,7 @@
  */
 
 // Declare latest theme version
-$GLOBALS['thinkup_theme_version'] = '1.10.3';
+$GLOBALS['thinkup_theme_version'] = '1.11.0';
 
 // Setup content width
 function thinkup_content_width() {
@@ -22,6 +22,9 @@ add_action( 'after_setup_theme', 'thinkup_content_width', 0 );
 	// Add Cusomizer Framework
 	require_once( get_template_directory() . '/admin/main/framework.php' );
 	require_once( get_template_directory() . '/admin/main/options.php' );
+
+	// Add Panels Framework
+	require_once( get_template_directory() . '/admin/main-panels/panels.php' );
 
 	// Add Toolbox Framework
 	require_once( get_template_directory() . '/admin/main-toolbox/toolbox.php' );
