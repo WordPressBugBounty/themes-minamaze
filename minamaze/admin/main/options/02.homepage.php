@@ -219,7 +219,7 @@ $slider_default = NULL;
 					thinkup_input_sliderhomepage();
 				echo '</ul></div></div>';
 				echo '</div></div>';
-				
+
 			}
 
 		}
@@ -284,14 +284,14 @@ $thinkup_homepage_section3_link  = thinkup_var ( 'thinkup_homepage_section3_link
 	if ( empty( $thinkup_homepage_section3_title ) ) $thinkup_homepage_section3_title = __( 'Step 3 &#45; Create Homepage', 'minamaze' );
 
 	// Set default values for descriptions
-	if ( empty( $thinkup_homepage_section1_desc ) ) 
-	$thinkup_homepage_section1_desc = __( 'To begin customizing your site go to Appearance &#45;&#62; Customizer and select Theme Options. Here&#39;s you&#39;ll find custom options to help build your site.', 'minamaze' );
+	if ( empty( $thinkup_homepage_section1_desc ) )
+	$thinkup_homepage_section1_desc = esc_html__( 'To begin customizing your site go to Appearance &#45;&#62; Customizer and select Theme Options. Here you&#39;ll find the options.', 'minamaze' );
 
-	if ( empty( $thinkup_homepage_section2_desc ) ) 
-	$thinkup_homepage_section2_desc = __( 'To add a slider go to Theme Options &#45;&#62; Homepage and choose page slider. The slider will use the page title, excerpt and featured image for the slides.', 'minamaze' );
+	if ( empty( $thinkup_homepage_section2_desc ) )
+	$thinkup_homepage_section2_desc = esc_html__( 'Go to Theme Options &#45;&#62; Homepage and choose page slider to add a slider. It&#39;ll use your page title, excerpt and featured image.', 'minamaze' );
 
-	if ( empty( $thinkup_homepage_section3_desc ) ) 
-	$thinkup_homepage_section3_desc = __( 'To add featured content go to Theme Options &#45;&#62; Homepage (Featured) and turn the switch on then add the content you want for each section.', 'minamaze' );
+	if ( empty( $thinkup_homepage_section3_desc ) )
+	$thinkup_homepage_section3_desc = esc_html__( 'To add featured content go to Theme Options &#45;&#62; Homepage (Featured) and turn the switch on then add the content you want.', 'minamaze' );
 
 	// Get page names for links
 	if ( !empty( $thinkup_homepage_section1_link ) ) $thinkup_homepage_section1_link = get_permalink( $thinkup_homepage_section1_link );

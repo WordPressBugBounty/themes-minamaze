@@ -1,7 +1,7 @@
 /*
 Theme Name: Minamaze
 Text Domain: minamaze
-Version: 1.11.2
+Version: 1.12.0
 Requires at least: 5.0
 Tested up to: 6.9
 Requires PHP: 7.0
@@ -199,7 +199,7 @@ select,
 textarea {
 	color: #888;
 	font-family: Open Sans, Helvetica, Arial;
-	font-size: 12px;
+	font-size: 14px;
 	line-height: 1.7;
 	word-wrap: break-word;
 }

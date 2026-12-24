@@ -3,7 +3,7 @@ Contributors: thinkupthemes
 Requires at least: 5.0
 Tested up to: 6.9
 Requires PHP: 7.0
-Version: 1.11.2
+Version: 1.12.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Tags: one-column, two-columns, three-columns, four-columns, right-sidebar, left-sidebar, custom-header, custom-logo, custom-menu, full-width-template, theme-options, threaded-comments, featured-images, featured-image-header, post-formats, sticky-post, translation-ready, flexible-header, custom-background, grid-layout, footer-widgets, blog, e-commerce, photography, rtl-language-support
@@ -78,6 +78,11 @@ The following opensource projects, graphics, fonts, API's or other files as list
 
 
 == Changelog ==
+
+= 1.12.0
+- Fixed:   Translation text-domain changed from using variable $theme_name to hardcoding theme text-domain.
+- Fixed:   Capitalization of WordPress corrected.
+- Updated: Body font size changed to 14px.
 
 = 1.11.2
 - Fixed:   Duplicate panel issue on Gutenberg pages fixed to ensure panel only appears once.

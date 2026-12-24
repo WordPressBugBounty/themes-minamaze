@@ -187,8 +187,8 @@ if ( ! class_exists( 'thinkup_toolbox_section' ) ) {
 				// Menu subpages
 				add_submenu_page(
 					'thinkup-setup',
-					esc_html__( 'Guide', strtolower( $theme_name ) ),
-					esc_html__( 'Guide', strtolower( $theme_name ) ),
+					esc_html__( 'Guide', 'minamaze' ),
+					esc_html__( 'Guide', 'minamaze' ),
 					'activate_plugins',
 					'thinkup-setup',
 					array(
@@ -198,8 +198,8 @@ if ( ! class_exists( 'thinkup_toolbox_section' ) ) {
 				);
 			    // add_submenu_page(
 				// 	'thinkup-setup',
-				// 	esc_html__( 'Free vs Pro', strtolower( $theme_name ) ),
-				// 	esc_html__( 'Free vs Pro', strtolower( $theme_name ) ),
+				// 	esc_html__( 'Free vs Pro', 'minamaze' ),
+				// 	esc_html__( 'Free vs Pro', 'minamaze' ),
 				// 	'activate_plugins',
 				// 	'thinkup-pro',
 				// 	array(
@@ -209,22 +209,22 @@ if ( ! class_exists( 'thinkup_toolbox_section' ) ) {
 				// );
 				// add_submenu_page(
 				// 	'thinkup-setup',
-				// 	esc_html__( 'Hire a Developer', strtolower( $theme_name ) ),
-				// 	esc_html__( 'Hire a Developer', strtolower( $theme_name ) ),
+				// 	esc_html__( 'Hire a Developer', 'minamaze' ),
+				// 	esc_html__( 'Hire a Developer', 'minamaze' ),
 				// 	'activate_plugins',
 				// 	esc_url( 'https://www.thinkupthemes.com/hire/' )
 				// );
 				add_submenu_page(
 					'thinkup-setup',
-					esc_html__( 'Upgrade Now', strtolower( $theme_name ) ),
-					esc_html__( 'Upgrade Now', strtolower( $theme_name ) ),
+					esc_html__( 'Upgrade Now', 'minamaze' ),
+					esc_html__( 'Upgrade Now', 'minamaze' ),
 					'activate_plugins',
 					esc_url( 'https://www.thinkupthemes.com/themes/' . strtolower($theme_name) . '/?utm_campaign=upgrade&utm_medium=sidebar&utm_source=WordPress' )
 				);
 			    // add_submenu_page(
 				// 	'thinkup-setup',
-				// 	esc_html__( 'Addons', strtolower($theme_name) ),
-				// 	esc_html__( 'Addons', strtolower($theme_name) ),
+				// 	esc_html__( 'Addons', 'minamaze' ),
+				// 	esc_html__( 'Addons', 'minamaze' ),
 				// 	'activate_plugins',
 				// 	'thinkup-addons',
 				// 	array(
@@ -266,7 +266,7 @@ if ( ! class_exists( 'thinkup_toolbox_section' ) ) {
 
 					echo '<div class="thinkup-toolbox-about updated notice is-dismissible">';
 					echo '<a class="notice-dismiss" href="' . esc_url(wp_nonce_url(remove_query_arg(array('activated'), add_query_arg('thinkup-hide-notice', 'welcome')), 'thinkup_hide_notices_nonce', '_thinkup_notice_nonce')) . '" style="z-index: 0;padding: 10px;text-decoration: none;" >';
-					echo '<span class="screen-reader-text">' . esc_html__('Dismiss this notice.', strtolower( $theme_name )). '</span>';
+					echo '<span class="screen-reader-text">' . esc_html__('Dismiss this notice.', 'minamaze'). '</span>';
 					echo '</a>';
 					echo wp_kses_post( $this->notification );
 					echo '</div>';
@@ -651,10 +651,10 @@ if ( ! class_exists( 'thinkup_toolbox_section' ) ) {
 
 			if (isset($_GET['thinkup-hide-notice']) && isset($_GET['_thinkup_notice_nonce'])) {
 				if (!wp_verify_nonce($_GET['_thinkup_notice_nonce'], 'thinkup_hide_notices_nonce')) {
-					wp_die(esc_html__('Action failed. Please refresh the page and retry.', strtolower( $theme_slug )));
+					wp_die(esc_html__('Action failed. Please refresh the page and retry.', 'minamaze'));
 				}
 				if (!current_user_can('edit_theme_options')) {
-					wp_die(esc_html__('You do not have the necessary permission to perform this action.', strtolower( $theme_slug )));
+					wp_die(esc_html__('You do not have the necessary permission to perform this action.', 'minamaze'));
 				}
 				update_option($theme_slug . '_thinkup_notice_welcome', 1);
 			}
